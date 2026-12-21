@@ -1,4 +1,4 @@
 # Data
 
-This folder contains the extracted dataset used for the analyses in this study.
-The final dataset will be deposited in Zenodo and made publicly available upon publication.
+The dataset will be deposited in Zenodo and made publicly available upon publication.
+https://doi.org/10.5281/zenodo.21341950
